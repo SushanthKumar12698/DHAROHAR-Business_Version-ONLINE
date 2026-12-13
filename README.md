@@ -1,5 +1,6 @@
 # dharohar-business-Version
-[https://sushanthkumar12698.github.io/dharohar-business-Version/](https://sushanthkumar12698.github.io/DHAROHAR-Business_Version-ONLINE/)
+https://sushanthkumar12698.github.io/DHAROHAR-Business_Version-ONLINE/
+
 
 credits: RAVIKUMAR SIR (AMRITA VISHWA VIDYAAPEETHAM ,BANGLORE)
 
